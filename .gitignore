@@ -1,0 +1,35 @@
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.xcworkspace/xcuserdata
+*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Generated project (regenerate with `xcodegen generate`)
+AsciCam.xcodeproj/
+
+# Profile data
+*.profdata
+*.profraw
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Logs
+*.log
+
+# Captures created when testing manually
+AsciCam/Resources/Documents/
+
+# Backup
+*.orig
